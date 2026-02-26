@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 3 - Quiz & Joke App</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Interactive Quiz & Joke App</h1>
+    <p>Created by Kusha Garg • Internship Task-3</p>
+</header>
+
+<div class="container">
+
+    <!-- QUIZ SECTION -->
+    <div class="card">
+        <h2>Mini Quiz</h2>
+
+        <p>1. HTML stands for?</p>
+        <label class="option">
+            <input type="radio" name="q1" value="1">
+            Hyper Text Markup Language
+        </label>
+        <label class="option">
+            <input type="radio" name="q1" value="0">
+            High Transfer Machine Language
+        </label>
+
+        <p>2. CSS is used for?</p>
+        <label class="option">
+            <input type="radio" name="q2" value="1">
+            Styling webpages
+        </label>
+        <label class="option">
+            <input type="radio" name="q2" value="0">
+            Creating database
+        </label>
+
+        <p>3. JavaScript is used for?</p>
+        <label class="option">
+            <input type="radio" name="q3" value="1">
+            Adding interactivity
+        </label>
+        <label class="option">
+            <input type="radio" name="q3" value="0">
+            Designing hardware
+        </label>
+
+        <button onclick="checkQuiz()">Submit Quiz</button>
+
+        <p id="score"></p>
+    </div>
+
+
+    <!-- API SECTION -->
+    <div class="card">
+        <h2>Get a Random Joke</h2>
+
+        <button onclick="getJoke()">Get Joke</button>
+
+        <p id="joke"></p>
+    </div>
+
+</div>
+
+<footer>
+    Built with HTML • CSS • JavaScript • API
+</footer>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
